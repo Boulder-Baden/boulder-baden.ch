@@ -9,5 +9,6 @@
   { "name": "Bundesfeier", "date": "1. August", "time": "10 bis 19" },
   { "name": "Heiligabend", "date": "24. Dezember", "time": " 9 bis 16" },
   { "name": "Weihnachten", "date": "25. Dezember", "time": "10 bis 19" },
-  { "name": "Stephanstag", "date": "26. Dezember", "time": "10 bis 19" }
+  { "name": "Stephanstag", "date": "26. Dezember", "time": "10 bis 19" },
+  { "name": "Silvester", "date": "31. Dezember", "time": "10 bis 19" }
 ]
